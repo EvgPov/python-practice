@@ -17,8 +17,8 @@ if __name__ == "__main__":
         ([[5]], [[5]]),
     ]
 
-    for matrix, expected in examples:
-        print(f"Матрица: {matrix}")
-        result = transpose(matrix)
+    for input_matrix, expected in examples:
+        print(f"Матрица: {input_matrix}")
+        result = transpose(input_matrix)
         status = "OK" if result == expected else "ОШИБКА"
         print(f"  → {result} (ожидалось {expected}) {status}")
