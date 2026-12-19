@@ -12,4 +12,4 @@ if __name__ == "__main__":
     try:
         print(f"Дней с начала {user_date[:4]} года: {day_of_year(user_date)}")
     except ValueError:
-        print("Неверный формат даты. Пример: 2020-01-05")
+        print("Неверный формат даты. Пример: 2020-01-05_heaps_trees_2026-12-19")
